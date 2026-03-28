@@ -1,0 +1,8 @@
+# Secrets / credentials
+storage/lapor-kominfo-4e3ee7663c63.json
+*.json.bak
+
+# Environment files
+.env
+.env.*
+!.env.example

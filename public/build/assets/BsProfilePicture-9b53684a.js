@@ -1,0 +1,1 @@
+import{r as e,o as r,a}from"./app-a8f20b55.js";const s={src:"/images/avatar-default.png",class:"bg-[#e4e4e5]",name:"profile-picture",alt:"profile-picture"},i={__name:"BsProfilePicture",props:{},setup(t){return e(!1),(o,c)=>(r(),a("img",s))}};export{i as _};
